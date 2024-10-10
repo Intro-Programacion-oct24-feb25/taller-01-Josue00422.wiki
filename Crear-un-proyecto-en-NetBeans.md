@@ -1,7 +1,13 @@
 # Mi primer proyecto 
 
 Los pasos para crear un proyecto en **NetBeans** es:
-## 1 uno 
-## 2 dos 
-## 3 tres 
+## 1 uno : primero iniciamos la aplicación dé NetBeans en nuestro dispositivo
+![image](https://github.com/user-attachments/assets/4a182d0b-6637-4d7b-8865-e050b89d1512)
+
+## 2 dos: en la parte superior izquierda buscamos (FILe) y creamos un nuevo proyecto 
+![image](https://github.com/user-attachments/assets/eafc47a4-0a7d-491d-a44f-52d24e339ee8)
+
+## 3 tres: le damos un nombre a nuestro proyecto y le damos finalizar 
+![image](https://github.com/user-attachments/assets/294b51a1-da2b-4a60-ab16-483cd7a77c78)
+## 4 cuatro:
 
