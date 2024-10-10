@@ -9,5 +9,7 @@ Los pasos para crear un proyecto en **NetBeans** es:
 
 ## 3 tres: le damos un nombre a nuestro proyecto y le damos finalizar 
 ![image](https://github.com/user-attachments/assets/294b51a1-da2b-4a60-ab16-483cd7a77c78)
-## 4 cuatro:
+## 4 cuatro: una ves cargada la pagina ingresamos el codigo 
+![image](https://github.com/user-attachments/assets/6b70e651-7367-42fc-b11d-ed25741e809e)
+
 
