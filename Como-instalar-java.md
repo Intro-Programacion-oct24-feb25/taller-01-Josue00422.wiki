@@ -9,4 +9,6 @@
 ![image](https://github.com/user-attachments/assets/0d9905ee-26bd-4a38-9994-c9d7434bfae5)
 
 ## 4 cuatro Una vez realizado el procedimiento ejecutamos y ya esta lista para utilizar
+![image](https://github.com/user-attachments/assets/d53f1872-0815-43d6-9e46-3828eeea8be3)
+
 ## fim
